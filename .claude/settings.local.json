@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:id.wikipedia.org)",
+      "WebFetch(domain:pasca.unair.ac.id)",
+      "WebFetch(domain:www.tribunnews.com)",
+      "WebFetch(domain:en.unesa.ac.id)",
+      "WebFetch(domain:radarsurabaya.jawapos.com)",
+      "WebFetch(domain:ypid.or.id)",
+      "WebFetch(domain:www.harianbhirawa.co.id)",
+      "WebFetch(domain:www.alhikmahsby.sch.id)",
+      "WebFetch(domain:unida.gontor.ac.id)",
+      "WebFetch(domain:ydsf.org)",
+      "Bash(curl -L -o \"halal-bihalal-dakwah-2026.jpg\" \"https://asset.tribunnews.com/ZJntu_g2BmpkPYxgCvpdEjcg67k=/1200x675/filters:upscale\\(\\):quality\\(30\\):format\\(webp\\):focal\\(0.5x0.5:0.5x0.5\\)/tribunnews/foto/bank/originals/Acara-Halal-Bihalal-Komunitas-Dakwah-Abdulkadir-Baraja.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"doktor-hc-unesa.png\" \"https://en.unesa.ac.id/images/foto-27-09-2017-03-19-40-2133.png\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"dialog-ydsf.jpg\" \"https://api.ydsf.org/file/6a05daec39e55e72\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"hari-guru-nasional-01.jpg\" \"https://ypid.or.id/wp-content/uploads/2021/12/P1180143-scaled.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"hari-guru-nasional-02.jpg\" \"https://ypid.or.id/wp-content/uploads/2021/12/P1180155-630x300.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"hari-guru-nasional-03.jpg\" \"https://ypid.or.id/wp-content/uploads/2021/12/P1180145-630x300.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"hari-guru-nasional-04.jpg\" \"https://ypid.or.id/wp-content/uploads/2021/12/P1180116-630x300.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"hari-guru-nasional-05.jpg\" \"https://ypid.or.id/wp-content/uploads/2021/12/P1180124-630x300.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"logo-al-hikmah.png\" \"https://www.alhikmahsby.sch.id/assets/al-hikmah-logo.png\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"logo-al-hikmah-white.png\" \"https://www.alhikmahsby.sch.id/assets/al-hikmah-logo-white.png\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"boarding-school.jpg\" \"https://alhikmahsby.s3.ap-southeast-1.amazonaws.com/images/MetodeBelajar/MetodeBelajar_4.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"golden-triangle.jpg\" \"https://alhikmahsby.s3.ap-southeast-1.amazonaws.com/images/MetodeBelajar/MetodeBelajar_3.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"e-learning.jpg\" \"https://alhikmahsby.s3.ap-southeast-1.amazonaws.com/images/MetodeBelajar/MetodeBelajar_2.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"prestasi-01.jpg\" \"https://alhikmahsby.s3.ap-southeast-1.amazonaws.com/images/galeri-prestasi/yayasan/galeri_prestasi_262.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"prestasi-02.jpg\" \"https://alhikmahsby.s3.ap-southeast-1.amazonaws.com/images/galeri-prestasi/yayasan/galeri_prestasi_259.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"prestasi-03.jpg\" \"https://alhikmahsby.s3.ap-southeast-1.amazonaws.com/images/galeri-prestasi/yayasan/galeri_prestasi_256.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"prestasi-04.jpg\" \"https://alhikmahsby.s3.ap-southeast-1.amazonaws.com/images/galeri-prestasi/yayasan/galeri_prestasi_255.jpg\" -s -w \"%{http_code}\")",
+      "Bash(curl -L -o \"berita-01.jpg\" \"https://alhikmahsby.s3.ap-southeast-1.amazonaws.com/images/berita/yayasan/berita_1926.jpg\" -s -w \"%{http_code}\")",
+      "Bash(find *)",
+      "Bash(start *)"
+    ]
+  }
+}

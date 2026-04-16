@@ -1,0 +1,1958 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribute - Dr. (HC) Ir. Abdulkadir Baraja | Sang Komposer Peradaban</title>
+    <style>
+        /* ===== RESET & BASE ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --gold: #C9A84C;
+            --gold-light: #E8D48B;
+            --gold-dark: #8B6914;
+            --green-deep: #0A3D2E;
+            --green-dark: #0D4D3A;
+            --green-medium: #1A6B52;
+            --green-light: #2D8B6E;
+            --cream: #F5F0E1;
+            --cream-dark: #E8DFC8;
+            --white: #FFFFFF;
+            --dark: #1A1A1A;
+            --text: #2C2C2C;
+            --text-light: #5A5A5A;
+            --shadow: 0 4px 30px rgba(0,0,0,0.12);
+            --shadow-lg: 0 10px 60px rgba(0,0,0,0.15);
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: var(--text);
+            background: var(--cream);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* ===== TYPOGRAPHY ===== */
+        .font-arabic {
+            font-family: 'Traditional Arabic', 'Scheherazade New', 'Amiri', serif;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        /* ===== NAVIGATION ===== */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 15px 0;
+            transition: all 0.4s ease;
+        }
+
+        nav.scrolled {
+            background: rgba(10, 61, 46, 0.97);
+            backdrop-filter: blur(10px);
+            padding: 10px 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+        }
+
+        nav .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .nav-brand {
+            color: var(--gold);
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        nav .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav .nav-links a {
+            color: var(--gold-light);
+            text-decoration: none;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        nav .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.3s;
+        }
+
+        nav .nav-links a:hover::after { width: 100%; }
+        nav .nav-links a:hover { color: var(--gold); }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .nav-toggle span {
+            display: block;
+            width: 25px;
+            height: 2px;
+            background: var(--gold);
+            margin: 5px 0;
+            transition: 0.3s;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--green-deep) 0%, #0B2E23 40%, #061A14 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(ellipse at 20% 50%, rgba(201, 168, 76, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 50%, rgba(201, 168, 76, 0.05) 0%, transparent 50%);
+        }
+
+        .hero .geometric-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.04;
+            background-image:
+                repeating-linear-gradient(0deg, transparent, transparent 80px, rgba(201,168,76,0.3) 80px, rgba(201,168,76,0.3) 81px),
+                repeating-linear-gradient(90deg, transparent, transparent 80px, rgba(201,168,76,0.3) 80px, rgba(201,168,76,0.3) 81px);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 40px 30px;
+            max-width: 900px;
+        }
+
+        .hero .bismillah {
+            font-size: 2.2rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+
+        .hero .subtitle-top {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 30px;
+            opacity: 0.8;
+        }
+
+        .hero .divider-ornament {
+            width: 120px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 0 auto 30px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--white);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 .gold { color: var(--gold); }
+
+        .hero .title-desc {
+            font-size: 1.4rem;
+            color: var(--gold-light);
+            font-style: italic;
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+
+        .hero .full-name {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 1rem;
+            color: rgba(255,255,255,0.6);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+        }
+
+        .hero .tagline {
+            font-size: 1.15rem;
+            color: rgba(255,255,255,0.7);
+            max-width: 650px;
+            margin: 0 auto 50px;
+            line-height: 1.9;
+        }
+
+        .hero .scroll-indicator {
+            display: inline-block;
+            color: var(--gold);
+            text-decoration: none;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .hero .scroll-indicator .arrow {
+            display: block;
+            font-size: 1.5rem;
+            margin-top: 8px;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(10px); }
+        }
+
+        /* ===== SECTIONS COMMON ===== */
+        section {
+            padding: 100px 30px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--green-deep);
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            font-style: italic;
+            margin-bottom: 50px;
+            max-width: 700px;
+        }
+
+        .gold-line {
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light));
+            margin-bottom: 30px;
+        }
+
+        /* ===== OPENING / MUQADDIMAH ===== */
+        .opening {
+            background: var(--white);
+        }
+
+        .opening-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .opening-image {
+            position: relative;
+        }
+
+        .opening-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .opening-image .frame-accent {
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--gold);
+            border-radius: 8px;
+            z-index: -1;
+        }
+
+        .opening-text .lead {
+            font-size: 1.3rem;
+            color: var(--green-deep);
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .opening-text p {
+            margin-bottom: 20px;
+            color: var(--text);
+            font-size: 1.05rem;
+        }
+
+        .data-card {
+            background: linear-gradient(135deg, var(--green-deep), var(--green-dark));
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 30px;
+            color: var(--white);
+        }
+
+        .data-card h4 {
+            color: var(--gold);
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        .data-card .data-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.95rem;
+        }
+
+        .data-card .data-row:last-child { border-bottom: none; }
+
+        .data-card .data-label {
+            color: var(--gold-light);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.85rem;
+        }
+
+        /* ===== QUOTE BANNER ===== */
+        .quote-banner {
+            background: linear-gradient(135deg, var(--green-deep), var(--green-dark));
+            padding: 80px 30px;
+            text-align: center;
+        }
+
+        .quote-banner .quote-mark {
+            font-size: 5rem;
+            color: var(--gold);
+            line-height: 1;
+            opacity: 0.4;
+        }
+
+        .quote-banner blockquote {
+            font-size: 1.8rem;
+            color: var(--white);
+            font-style: italic;
+            max-width: 800px;
+            margin: 0 auto 20px;
+            line-height: 1.6;
+        }
+
+        .quote-banner .quote-author {
+            color: var(--gold);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+        }
+
+        /* ===== TIMELINE ===== */
+        .timeline-section {
+            background: var(--cream);
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--gold), var(--green-medium), var(--gold));
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: calc(50% + 40px);
+            padding-bottom: 50px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(even) {
+            justify-content: flex-start;
+            padding-right: 0;
+            padding-left: calc(50% + 40px);
+        }
+
+        .timeline-item .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 5px;
+            width: 18px;
+            height: 18px;
+            background: var(--gold);
+            border: 4px solid var(--cream);
+            border-radius: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+        }
+
+        .timeline-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 25px 30px;
+            box-shadow: var(--shadow);
+            max-width: 450px;
+            position: relative;
+        }
+
+        .timeline-card .year {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.8rem;
+            color: var(--gold-dark);
+            letter-spacing: 2px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .timeline-card h3 {
+            font-size: 1.15rem;
+            color: var(--green-deep);
+            margin-bottom: 10px;
+        }
+
+        .timeline-card p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* ===== AL-HIKMAH SECTION ===== */
+        .alhikmah {
+            background: var(--white);
+        }
+
+        .alhikmah-hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 60px;
+            align-items: center;
+        }
+
+        .alhikmah-hero .text h3 {
+            font-size: 1.8rem;
+            color: var(--green-deep);
+            margin-bottom: 15px;
+        }
+
+        .alhikmah-hero .text .tagline-school {
+            font-size: 1.1rem;
+            color: var(--gold-dark);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .alhikmah-hero .text p {
+            font-size: 1.02rem;
+            margin-bottom: 15px;
+            color: var(--text);
+        }
+
+        .alhikmah-hero .image-stack {
+            position: relative;
+            height: 400px;
+        }
+
+        .alhikmah-hero .image-stack img {
+            position: absolute;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            object-fit: cover;
+        }
+
+        .alhikmah-hero .image-stack img:nth-child(1) {
+            width: 65%;
+            height: 280px;
+            top: 0;
+            left: 0;
+            z-index: 2;
+        }
+
+        .alhikmah-hero .image-stack img:nth-child(2) {
+            width: 55%;
+            height: 240px;
+            bottom: 0;
+            right: 0;
+            z-index: 3;
+            border: 4px solid var(--white);
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .pillar-card {
+            background: linear-gradient(135deg, var(--cream), var(--white));
+            border-radius: 12px;
+            padding: 30px 25px;
+            text-align: center;
+            border: 1px solid var(--cream-dark);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .pillar-card .pillar-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--green-deep), var(--green-medium));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 1.5rem;
+        }
+
+        .pillar-card h4 {
+            font-size: 1rem;
+            color: var(--green-deep);
+            margin-bottom: 10px;
+        }
+
+        .pillar-card p {
+            font-size: 0.88rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .jenjang-list {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+            margin-top: 50px;
+        }
+
+        .jenjang-item {
+            background: var(--green-deep);
+            color: var(--white);
+            border-radius: 10px;
+            padding: 25px 15px;
+            text-align: center;
+            transition: background 0.3s;
+        }
+
+        .jenjang-item:hover { background: var(--green-medium); }
+
+        .jenjang-item .level {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+        }
+
+        .jenjang-item .name {
+            font-size: 1.05rem;
+            font-weight: 700;
+        }
+
+        .jenjang-item .loc {
+            font-size: 0.78rem;
+            color: rgba(255,255,255,0.6);
+            margin-top: 5px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        /* ===== ESSAY / NARASI ===== */
+        .essay {
+            background: linear-gradient(to bottom, var(--cream), var(--white));
+        }
+
+        .essay-body {
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        .essay-body .drop-cap::first-letter {
+            float: left;
+            font-size: 4.5rem;
+            line-height: 0.8;
+            padding-right: 10px;
+            color: var(--green-deep);
+            font-weight: 700;
+        }
+
+        .essay-body p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            text-align: justify;
+            color: var(--text);
+        }
+
+        .essay-body h3 {
+            font-size: 1.6rem;
+            color: var(--green-deep);
+            margin: 50px 0 25px;
+            padding-top: 30px;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .essay-body .highlight-box {
+            background: linear-gradient(135deg, var(--green-deep), var(--green-dark));
+            color: var(--white);
+            border-radius: 12px;
+            padding: 30px 35px;
+            margin: 35px 0;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            border-left: 5px solid var(--gold);
+        }
+
+        .essay-body .highlight-box strong { color: var(--gold-light); }
+
+        .essay-body .numbered-list {
+            list-style: none;
+            margin: 25px 0;
+        }
+
+        .essay-body .numbered-list li {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 25px;
+            align-items: flex-start;
+        }
+
+        .essay-body .numbered-list .num {
+            flex-shrink: 0;
+            width: 45px;
+            height: 45px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-weight: 700;
+            color: var(--green-deep);
+            font-size: 1.1rem;
+        }
+
+        .essay-body .numbered-list .content h4 {
+            font-size: 1.05rem;
+            color: var(--green-deep);
+            margin-bottom: 5px;
+        }
+
+        .essay-body .numbered-list .content p {
+            font-size: 0.98rem;
+            margin-bottom: 0;
+        }
+
+        .essay-author {
+            text-align: right;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid var(--gold);
+        }
+
+        .essay-author .name {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--green-deep);
+        }
+
+        .essay-author .role {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-style: italic;
+        }
+
+        /* ===== LEMBAGA / INSTITUTIONS ===== */
+        .lembaga {
+            background: var(--green-deep);
+            color: var(--white);
+        }
+
+        .lembaga .section-label { color: var(--gold-light); }
+        .lembaga .section-title { color: var(--white); }
+        .lembaga .section-subtitle { color: rgba(255,255,255,0.7); }
+        .lembaga .gold-line { background: linear-gradient(90deg, var(--gold), transparent); }
+
+        .lembaga-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .lembaga-card {
+            background: rgba(255,255,255,0.07);
+            border: 1px solid rgba(201,168,76,0.2);
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .lembaga-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.12);
+        }
+
+        .lembaga-card .card-year {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.75rem;
+            color: var(--gold);
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .lembaga-card h3 {
+            font-size: 1.15rem;
+            color: var(--gold-light);
+            margin-bottom: 10px;
+        }
+
+        .lembaga-card p {
+            font-size: 0.92rem;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.7;
+        }
+
+        .lembaga-card .role-badge {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--green-deep);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-top: 12px;
+        }
+
+        /* ===== AWARDS ===== */
+        .awards {
+            background: var(--white);
+        }
+
+        .awards-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .award-card {
+            background: linear-gradient(135deg, var(--cream), var(--white));
+            border: 2px solid var(--gold);
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .award-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+        }
+
+        .award-card .award-year {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        .award-card h3 {
+            font-size: 1.3rem;
+            color: var(--green-deep);
+            margin-bottom: 10px;
+        }
+
+        .award-card .award-from {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .award-card p {
+            font-size: 0.95rem;
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* ===== HALALBIHALAL EVOLUTION ===== */
+        .evolution {
+            background: var(--cream);
+        }
+
+        .evo-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+            position: relative;
+        }
+
+        .evo-steps::before {
+            content: '';
+            position: absolute;
+            top: 35px;
+            left: 10%;
+            width: 80%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--green-medium), var(--gold));
+        }
+
+        .evo-step {
+            text-align: center;
+            padding: 0 15px;
+            position: relative;
+        }
+
+        .evo-step .evo-dot {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: var(--green-deep);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            position: relative;
+            z-index: 2;
+            border: 4px solid var(--cream);
+            box-shadow: 0 0 0 3px var(--gold);
+        }
+
+        .evo-step .evo-dot span {
+            color: var(--gold);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .evo-step h4 {
+            font-size: 1rem;
+            color: var(--green-deep);
+            margin-bottom: 8px;
+        }
+
+        .evo-step p {
+            font-size: 0.88rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* ===== VISI / VISION ===== */
+        .visi {
+            background: linear-gradient(135deg, var(--green-deep) 0%, #061A14 100%);
+            color: var(--white);
+        }
+
+        .visi .section-label { color: var(--gold-light); }
+        .visi .section-title { color: var(--white); }
+        .visi .gold-line { background: linear-gradient(90deg, var(--gold), transparent); }
+
+        .visi-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .visi-content .visi-text p {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 20px;
+        }
+
+        .etika-grid {
+            display: grid;
+            gap: 15px;
+        }
+
+        .etika-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: rgba(255,255,255,0.07);
+            border-radius: 10px;
+            padding: 18px 20px;
+            border-left: 3px solid var(--gold);
+        }
+
+        .etika-item .etika-num {
+            flex-shrink: 0;
+            width: 35px;
+            height: 35px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-weight: 700;
+            color: var(--green-deep);
+            font-size: 0.9rem;
+        }
+
+        .etika-item span {
+            font-size: 1rem;
+            color: var(--white);
+        }
+
+        /* ===== GALLERY ===== */
+        .gallery {
+            background: var(--white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            aspect-ratio: 4/3;
+            cursor: pointer;
+        }
+
+        .gallery-item.wide {
+            grid-column: span 2;
+        }
+
+        .gallery-item.tall {
+            grid-row: span 2;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-item .overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+            color: var(--white);
+            font-size: 0.82rem;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .gallery-item:hover .overlay { opacity: 1; }
+
+        /* ===== STATS ===== */
+        .stats-banner {
+            background: var(--gold);
+            padding: 60px 30px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .stat-item .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--green-deep);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+
+        .stat-item .stat-label {
+            font-size: 0.85rem;
+            color: var(--green-dark);
+            letter-spacing: 1px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        /* ===== CLOSING ===== */
+        .closing {
+            background: linear-gradient(135deg, var(--green-deep), #061A14);
+            text-align: center;
+            padding: 120px 30px;
+        }
+
+        .closing .closing-ornament {
+            width: 60px;
+            height: 60px;
+            border: 2px solid var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+        }
+
+        .closing .closing-ornament span {
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+
+        .closing h2 {
+            font-size: 2.2rem;
+            color: var(--white);
+            margin-bottom: 25px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .closing p {
+            font-size: 1.15rem;
+            color: rgba(255,255,255,0.7);
+            max-width: 650px;
+            margin: 0 auto 15px;
+            line-height: 1.8;
+        }
+
+        .closing .dua {
+            font-size: 1.6rem;
+            color: var(--gold);
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+
+        .closing .dua-translation {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.6);
+            font-style: italic;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #050F0B;
+            color: rgba(255,255,255,0.4);
+            text-align: center;
+            padding: 30px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.8rem;
+        }
+
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        /* ===== LIGHTBOX ===== */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.92);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .lightbox.active { display: flex; }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 90vh;
+            border-radius: 8px;
+            box-shadow: 0 0 40px rgba(0,0,0,0.5);
+        }
+
+        .lightbox .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: var(--white);
+            font-size: 2rem;
+            cursor: pointer;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: none;
+            border: none;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .pillars-grid { grid-template-columns: repeat(2, 1fr); }
+            .jenjang-list { grid-template-columns: repeat(3, 1fr); }
+            .lembaga-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero .title-desc { font-size: 1.1rem; }
+            .section-title { font-size: 1.8rem; }
+
+            .opening-grid,
+            .alhikmah-hero,
+            .visi-content,
+            .awards-grid { grid-template-columns: 1fr; }
+
+            .timeline::before { left: 20px; }
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                padding-left: 60px;
+                padding-right: 0;
+                justify-content: flex-start;
+            }
+            .timeline-item .timeline-dot { left: 20px; }
+
+            .evo-steps {
+                grid-template-columns: 1fr 1fr;
+                gap: 30px;
+            }
+            .evo-steps::before { display: none; }
+
+            .pillars-grid { grid-template-columns: 1fr; }
+            .jenjang-list { grid-template-columns: repeat(2, 1fr); }
+            .lembaga-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-item.wide { grid-column: span 1; }
+
+            nav .nav-links { display: none; }
+            nav .nav-links.open {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(10,61,46,0.98);
+                padding: 20px 30px;
+                gap: 15px;
+            }
+            .nav-toggle { display: block; }
+
+            .alhikmah-hero .image-stack {
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 1.8rem; }
+            .quote-banner blockquote { font-size: 1.3rem; }
+            .evo-steps { grid-template-columns: 1fr; }
+            .jenjang-list { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: 1fr; }
+            .gallery-grid { grid-template-columns: 1fr; }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .fade-in-left {
+            opacity: 0;
+            transform: translateX(-40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-in-right {
+            opacity: 0;
+            transform: translateX(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav id="navbar">
+    <div class="nav-inner">
+        <div class="nav-brand">TRIBUTE</div>
+        <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="#muqaddimah">Muqaddimah</a></li>
+            <li><a href="#perjalanan">Perjalanan</a></li>
+            <li><a href="#alhikmah">Al-Hikmah</a></li>
+            <li><a href="#narasi">Narasi</a></li>
+            <li><a href="#warisan">Warisan</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+    <div class="geometric-pattern"></div>
+    <div class="hero-content">
+        <div class="bismillah font-arabic">&#1576;&#1616;&#1587;&#1618;&#1605;&#1616; &#1575;&#1604;&#1604;&#1617;&#1607;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1618;&#1605;&#1614;&#1606;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1616;&#1610;&#1605;&#1616;</div>
+        <div class="subtitle-top">Sebuah Penghormatan</div>
+        <div class="divider-ornament"></div>
+        <h1>Sang <span class="gold">Komposer</span> Peradaban</h1>
+        <div class="title-desc">Merajut Harmoni Pendidikan, Dakwah, dan Kemanusiaan</div>
+        <div class="full-name">Dr. (HC) Ir. Abdulkadir Baraja</div>
+        <p class="tagline">Lebih dari setengah abad mengabdikan hidupnya untuk membangun institusi pendidikan Islam yang kuat, mencetak generasi beradab, dan menyalakan mercusuar peradaban dari Surabaya untuk Indonesia.</p>
+        <a href="#muqaddimah" class="scroll-indicator">
+            Mulai Perjalanan
+            <span class="arrow">&#8595;</span>
+        </a>
+    </div>
+</section>
+
+<!-- ===== MUQADDIMAH / OPENING ===== -->
+<section class="opening" id="muqaddimah">
+    <div class="container">
+        <div class="opening-grid">
+            <div class="opening-image fade-in-left">
+                <img src="aset-foto/abdulkadir-baraja/dialog-ydsf.jpg" alt="Dr. (HC) Ir. Abdulkadir Baraja">
+                <div class="frame-accent"></div>
+            </div>
+            <div class="opening-text fade-in-right">
+                <div class="section-label">Muqaddimah</div>
+                <div class="gold-line"></div>
+                <p class="lead">Dari Solo ke Surabaya, dari ruang tamu sederhana ke panggung peradaban. Inilah kisah seorang insinyur yang memilih menjadi arsitek masa depan umat.</p>
+
+                <p>Abdulkadir Baraja lahir pada 11 Juni 1945 di kota Solo, Jawa Tengah, putra dari Muhammad Baraja. Dalam dirinya mengalir darah pejuang dan semangat intelektual yang kelak akan mengubah lanskap pendidikan Islam di Jawa Timur.</p>
+
+                <p>Sejak muda, beliau sudah menunjukkan bakat kepemimpinan. Di bangku SMP Taman Siswa Praban Surabaya tahun 1961, beliau menjadi Sekretaris Umum PII (Pelajar Islam Indonesia) Cabang Surabaya. Sebuah awal yang menandai perjalanan panjang pengabdian.</p>
+
+                <p>Beliau menempuh pendidikan tinggi di Institut Teknologi Sepuluh Nopember (ITS) Surabaya, mengambil Teknik Elektro. Namun takdir menuntunnya bukan ke dunia kabel dan rangkaian listrik, melainkan ke rangkaian peradaban yang jauh lebih kompleks dan bermakna.</p>
+
+                <div class="data-card">
+                    <h4>Profil Singkat</h4>
+                    <div class="data-row">
+                        <span class="data-label">Nama Lengkap</span>
+                        <span>Dr. (HC) Ir. Abdulkadir Baraja</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-label">Tempat, Tanggal Lahir</span>
+                        <span>Solo, 11 Juni 1945</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-label">Panggilan</span>
+                        <span>Ustadz Kadir / Ami Kadir</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-label">Pendidikan</span>
+                        <span>Teknik Elektro, ITS Surabaya</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-label">Gelar Kehormatan</span>
+                        <span>Dr. HC, UNESA (2017)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== QUOTE BANNER 1 ===== -->
+<div class="quote-banner">
+    <div class="quote-mark">"</div>
+    <blockquote>Pendidikan adalah motor peradaban, dan guru adalah jantungnya.</blockquote>
+    <div class="quote-author">- Dr. (HC) Ir. Abdulkadir Baraja -</div>
+</div>
+
+<!-- ===== TIMELINE ===== -->
+<section class="timeline-section" id="perjalanan">
+    <div class="container">
+        <div class="section-label fade-in">Perjalanan Hidup</div>
+        <div class="gold-line fade-in"></div>
+        <h2 class="section-title fade-in">Lintasan Waktu Sang Komposer</h2>
+        <p class="section-subtitle fade-in">Dari seorang pelajar di Solo hingga menjadi tokoh pendidikan Islam yang disegani di tingkat nasional.</p>
+
+        <div class="timeline">
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="year">1945</div>
+                    <h3>Lahir di Solo</h3>
+                    <p>Abdulkadir Baraja lahir pada 11 Juni 1945 di kota Solo, Jawa Tengah. Putra dari Muhammad Baraja, beliau tumbuh dalam lingkungan keluarga yang menjunjung tinggi nilai-nilai Islam dan pendidikan.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="year">1961</div>
+                    <h3>Aktivis Muda di Surabaya</h3>
+                    <p>Saat bersekolah di SMP Taman Siswa Praban Surabaya, beliau terpilih sebagai Sekretaris Umum PII Cabang Surabaya. Aktif pula di organisasi Pelajar Al-Irsyad hingga menjadi Ketua Umum, lalu dipercaya di Departemen Pengkaderan Pelajar Al-Irsyad Pusat.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="year">1965-1974</div>
+                    <h3>Mahasiswa & Dosen ITS</h3>
+                    <p>Menempuh pendidikan Teknik Elektro di Institut Teknologi Sepuluh Nopember (ITS) Surabaya. Selama menjadi mahasiswa, aktif menggerakkan kegiatan dakwah di berbagai masjid kampus. Pada 1974, diangkat sebagai Asisten Dosen di almamaternya.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="year">1979</div>
+                    <h3>Mendirikan TK Al-Falah</h3>
+                    <p>Bersama rekan-rekannya, beliau berhasil mendirikan TK Al-Falah. Ini menjadi cikal bakal pengembangan lembaga pendidikan Al-Falah yang kemudian berkembang hingga jenjang SD, SMP, dan SMA. Sebuah batu pertama dari bangunan besar peradaban pendidikan Islam.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="year">1987</div>
+                    <h3>Mendirikan YDSF</h3>
+                    <p>Bersama H. Abdul Karim, beliau mendirikan Yayasan Dana Sosial Al-Falah (YDSF) yang kemudian berkembang menjadi salah satu lembaga filantropi Islam terbesar di Jawa Timur, bergerak di bidang dakwah, pendidikan, sosial, dan kemanusiaan.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="year">1990-an</div>
+                    <h3>Membangun Al-Hikmah Surabaya</h3>
+                    <p>Mendirikan dan membina Yayasan Lembaga Pendidikan Islam (YLPI) Al-Hikmah Surabaya, yang berkembang menjadi salah satu sekolah Islam terbaik dan terkemuka di Jawa Timur. Juga mendirikan Kualita Pendidikan Indonesia (KPI) untuk standarisasi mutu pendidikan.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="year">2017</div>
+                    <h3>Doktor Honoris Causa dari UNESA</h3>
+                    <p>Universitas Negeri Surabaya (UNESA) menganugerahkan gelar Doktor Honoris Causa (Dr. HC) pertamanya dalam bidang Manajemen Pendidikan kepada beliau pada 26 September 2017, atas jasa dan pengabdian dalam mengembangkan pendidikan di Jawa Timur dan Indonesia.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="year">2024</div>
+                    <h3>Inspiring Social Entrepreneur</h3>
+                    <p>Sekolah Pascasarjana Universitas Airlangga (UNAIR) menganugerahkan Pasca Award dengan kategori "Inspiring Social Entrepreneur in Education" atas kontribusi luar biasa beliau dalam membangun ekosistem pendidikan Islam yang berkelanjutan.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="year">2026</div>
+                    <h3>Halalbihalal Dakwah Surabaya</h3>
+                    <p>Pada 5 April 2026, beliau menggelar Halal Bi Halal Dakwah Surabaya yang dihadiri 280 peserta dari 50 organisasi Islam. Hadir pula Plt. Sekjen Kemendikbud Badri Munir Sukoco dan mantan Mendikbud Prof. Mohammad Nuh. Visi kolaborasi dakwah beliau terus membara di usia 80 tahun.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== AL-HIKMAH ===== -->
+<section class="alhikmah" id="alhikmah">
+    <div class="container">
+        <div class="alhikmah-hero">
+            <div class="text fade-in-left">
+                <div class="section-label">Magnum Opus</div>
+                <div class="gold-line"></div>
+                <h3>Al-Hikmah Surabaya</h3>
+                <p class="tagline-school">"Berbudi dan Berprestasi"</p>
+                <p>Al-Hikmah Surabaya adalah mahkota dari seluruh karya pendidikan Ustadz Kadir. Lebih dari sekadar sekolah, Al-Hikmah adalah manifestasi nyata dari keyakinan beliau bahwa pendidikan Islam bisa sekaligus unggul secara akademik dan mulia secara akhlak.</p>
+                <p>Di bawah bimbingan langsung beliau sebagai Ketua Pembina YLPI, Al-Hikmah berkembang menjadi salah satu lembaga pendidikan Islam terbaik dan terkemuka di Jawa Timur. Keberhasilannya bertumpu pada satu prinsip sederhana namun revolusioner: <strong>investasi terbesar harus ditanamkan pada guru dan kepala sekolah terbaik.</strong></p>
+                <p>Prinsip ini yang kemudian ingin beliau ekstrapolasi ke skala nasional melalui gerakan dakwah dan Halalbihalal tahunan.</p>
+            </div>
+            <div class="image-stack fade-in-right">
+                <img src="aset-foto/al-hikmah/full-day-school.jpg" alt="Al-Hikmah Full Day School">
+                <img src="aset-foto/al-hikmah/boarding-school.jpg" alt="Al-Hikmah Boarding School">
+            </div>
+        </div>
+
+        <!-- Pilar Keunggulan -->
+        <h3 class="fade-in" style="font-size:1.4rem; color:var(--green-deep); margin-bottom:10px; text-align:center;">Empat Pilar Keunggulan</h3>
+        <div class="pillars-grid">
+            <div class="pillar-card fade-in">
+                <div class="pillar-icon">
+                    <svg width="28" height="28" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <h4>Full Day School</h4>
+                <p>Kurikulum holistik yang menggabungkan keunggulan akademik, pembentukan karakter, dan pendalaman nilai-nilai Islam dalam satu hari penuh yang bermakna.</p>
+            </div>
+            <div class="pillar-card fade-in">
+                <div class="pillar-icon">
+                    <svg width="28" height="28" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </div>
+                <h4>Golden Triangle</h4>
+                <p>Konsep segitiga emas pendidikan yang menyatukan sinergi antara sekolah, orang tua, dan masyarakat dalam satu ekosistem yang saling menguatkan.</p>
+            </div>
+            <div class="pillar-card fade-in">
+                <div class="pillar-icon">
+                    <svg width="28" height="28" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                </div>
+                <h4>E-Learning</h4>
+                <p>Integrasi teknologi modern dalam proses pembelajaran, mempersiapkan siswa menghadapi tantangan era digital tanpa kehilangan nilai-nilai luhur.</p>
+            </div>
+            <div class="pillar-card fade-in">
+                <div class="pillar-icon">
+                    <svg width="28" height="28" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <h4>Boarding School</h4>
+                <p>Program pendidikan asrama yang membentuk karakter secara intensif, menanamkan kemandirian, kedisiplinan, dan ketaqwaan sepanjang waktu.</p>
+            </div>
+        </div>
+
+        <!-- Jenjang Pendidikan -->
+        <div class="jenjang-list">
+            <div class="jenjang-item fade-in">
+                <div class="level">Jenjang I</div>
+                <div class="name">KBTK</div>
+                <div class="loc">Gayungsari IV</div>
+            </div>
+            <div class="jenjang-item fade-in">
+                <div class="level">Jenjang II</div>
+                <div class="name">SD Unggulan</div>
+                <div class="loc">Gayung Kebonsari</div>
+            </div>
+            <div class="jenjang-item fade-in">
+                <div class="level">Jenjang III</div>
+                <div class="name">SMP</div>
+                <div class="loc">Kebonsari Elveka V</div>
+            </div>
+            <div class="jenjang-item fade-in">
+                <div class="level">Jenjang IV</div>
+                <div class="name">SMA</div>
+                <div class="loc">Kebonsari Elveka V</div>
+            </div>
+            <div class="jenjang-item fade-in">
+                <div class="level">Jenjang V</div>
+                <div class="name">Boarding</div>
+                <div class="loc">Surabaya</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== STATS BANNER ===== -->
+<div class="stats-banner">
+    <div class="stats-grid">
+        <div class="stat-item fade-in">
+            <div class="stat-number">80+</div>
+            <div class="stat-label">Tahun Usia</div>
+        </div>
+        <div class="stat-item fade-in">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Tahun Mengabdi</div>
+        </div>
+        <div class="stat-item fade-in">
+            <div class="stat-number">7+</div>
+            <div class="stat-label">Lembaga Didirikan</div>
+        </div>
+        <div class="stat-item fade-in">
+            <div class="stat-number">5</div>
+            <div class="stat-label">Jenjang Al-Hikmah</div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== NARASI / ESSAY ===== -->
+<section class="essay" id="narasi">
+    <div class="container">
+        <div class="essay-body">
+            <div class="section-label fade-in">Narasi Tribute</div>
+            <div class="gold-line fade-in"></div>
+            <h2 class="section-title fade-in">Sang Komposer Peradaban:<br>Rekam Jejak Halalbihalal Dr. (HC) Abdulkadir Baraja</h2>
+            <p class="section-subtitle fade-in">Oleh Ma'mun Afani, Peserta Halal bi Halal</p>
+
+            <p class="drop-cap fade-in">Saya masih ingat betul awal mula perjalanan itu. Bertahun-tahun lalu, Halalbihalal bersama Dr. (HC) Abdulkadir Baraja&mdash;atau yang akrab kami sapa Ustadz Kadir&mdash;hanyalah sebuah pertemuan hangat di dua ruang tamu yang sederhana.</p>
+
+            <p class="fade-in">Kami duduk lesehan, melingkar dalam kehangatan aroma gulai dan roti maryam yang khas. Di sana, tidak ada jarak. Pesan beliau mengalir jernih: tentang bagaimana Islam harus bangkit melalui institusi yang kuat.</p>
+
+            <div class="highlight-box fade-in">
+                Ustadz Kadir bukan tipe tokoh yang duduk hanya untuk sekadar bertukar sapa. Bagi beliau, <strong>setiap pertemuan adalah benih gerakan</strong>. Beliau adalah seorang <strong>"Komposer Gerakan Islam"</strong> di Surabaya. Di tangannya, potensi masjid, lembaga pendidikan, hingga para pengusaha dirajut menjadi satu harmoni kekuatan.
+            </div>
+
+            <h3 class="fade-in">Evolusi Ruang dan Rasa</h3>
+
+            <p class="fade-in">Seiring waktu, pertemuan itu bertumbuh. Dari ruang tamu meluber ke teras beratap terop, hingga akhirnya berpindah ke suasana modern di Restoran DK 26 yang dipenuhi tokoh nasional dan layar monitor besar. Terakhir, saat di Al Hikmah Surabaya, suasana sudah serupa seminar akbar dengan sistem registrasi yang rapi.</p>
+
+            <p class="fade-in">Saat peserta semakin membeludak, wajah Ustadz Kadir seringkali hanya bisa kami lihat dari kejauhan atau melalui suara yang menggema dari pengeras suara. Meski tempat berubah, satu hal tetap konsisten: narasi beliau bahwa pendidikan adalah motor peradaban, dan guru adalah jantungnya.</p>
+
+            <h3 class="fade-in">Melampaui Seremonial: Sebuah Titik Balik</h3>
+
+            <p class="fade-in">Meski acara semakin besar, saya menangkap ada satu harapan Ustadz Kadir yang mungkin belum sepenuhnya tuntas. Beliau tidak ingin Halalbihalal ini hanya menjadi ritual bermaaf-maafan tahunan. Beliau mendambakan sebuah titik balik gerakan.</p>
+
+            <p class="fade-in">Visi beliau memang raksasa&mdash;seperti mencetak guru berkualitas dalam skala penugasan besar. Namun, tantangan skala besar adalah "napas" yang seringkali terengah di tengah jalan. Program-program besar butuh tenaga besar.</p>
+
+            <h3 class="fade-in">Strategi "Compounding Effect" untuk Umat</h3>
+
+            <p class="fade-in">Mungkin, cara terbaik untuk mewujudkan mimpi besar beliau adalah dengan menerapkan prinsip ekonomi: memulai dari yang kecil, lalu biarkan bunga majemuk (<em>compounding effect</em>) bekerja.</p>
+
+            <p class="fade-in">Bayangkan jika setiap Halalbihalal melahirkan aksi nyata yang terukur:</p>
+
+            <ol class="numbered-list fade-in">
+                <li>
+                    <div class="num">1</div>
+                    <div class="content">
+                        <h4>Fokus pada Elit Pendidikan</h4>
+                        <p>Cukup mulai dengan 5 kepala sekolah atau guru terbaik di Surabaya untuk ditugaskan dengan standar gaji yang proporsional dan profesional.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="num">2</div>
+                    <div class="content">
+                        <h4>Sinergi Wakaf Produktif</h4>
+                        <p>Lembaga keuangan yang beliau bina fokus membangun wakaf produktif khusus untuk membiayai gaji para kepala sekolah ini. Jika belum mampu membiayai lima, kita mulai dari satu. Satu mercusuar lebih baik.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="num">3</div>
+                    <div class="content">
+                        <h4>Amplifikasi Media</h4>
+                        <p>Gandeng tim media yang mumpuni. Publikasi yang profesional akan membangun kepercayaan, dan saat kepercayaan muncul, dukungan dana perlahan akan mengalir.</p>
+                    </div>
+                </li>
+            </ol>
+
+            <h3 class="fade-in">Menuju Senyum Lebar Sang Guru</h3>
+
+            <p class="fade-in">Al Hikmah berhasil menjadi sekolah terbaik karena satu fokus: <strong>Guru dan Kepala Sekolah terbaik</strong>. Sekarang, saatnya melakukan ekstrapolasi keberhasilan itu ke skala yang lebih luas melalui momentum Halalbihalal.</p>
+
+            <div class="highlight-box fade-in">
+                Jika setiap tahun kita berhasil menambah <strong>5 kepala sekolah berkualitas</strong>, maka dalam satu dekade kita akan memiliki <strong>50 sekolah Islam yang tangguh</strong>. Inilah gerakan yang berkelanjutan.
+            </div>
+
+            <p class="fade-in">Mungkin dengan cara ini Dr. (HC) Abdulkadir Baraja tersenyum lebar di setiap pertemuan karena melihat benih yang beliau tanam di ruang tamu dulu, kini telah menjadi <strong>hutan peradaban yang rimbun</strong>.</p>
+
+            <div class="essay-author fade-in">
+                <div class="name">Ma'mun Afani</div>
+                <div class="role">Peserta Halal bi Halal</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== QUOTE BANNER 2 ===== -->
+<div class="quote-banner">
+    <div class="quote-mark">"</div>
+    <blockquote>Jika lembaga-lembaga dakwah yang ada berkolaborasi bersama, akan tercipta sebuah kekuatan yang dahsyat.</blockquote>
+    <div class="quote-author">- Dr. (HC) Ir. Abdulkadir Baraja, Halal Bi Halal 2026 -</div>
+</div>
+
+<!-- ===== EVOLUSI HALALBIHALAL ===== -->
+<section class="evolution">
+    <div class="container">
+        <div class="section-label fade-in">Evolusi Gerakan</div>
+        <div class="gold-line fade-in"></div>
+        <h2 class="section-title fade-in">Dari Ruang Tamu ke Seminar Akbar</h2>
+        <p class="section-subtitle fade-in">Perjalanan Halalbihalal bersama Ustadz Kadir mencerminkan pertumbuhan gerakan dakwah yang organik dan penuh berkah.</p>
+
+        <div class="evo-steps">
+            <div class="evo-step fade-in">
+                <div class="evo-dot"><span>FASE 1</span></div>
+                <h4>Ruang Tamu</h4>
+                <p>Dua ruang tamu sederhana. Duduk lesehan, melingkar dalam kehangatan aroma gulai dan roti maryam. Intim, penuh makna, tanpa jarak.</p>
+            </div>
+            <div class="evo-step fade-in">
+                <div class="evo-dot"><span>FASE 2</span></div>
+                <h4>Teras Terop</h4>
+                <p>Peserta bertambah, ruang tamu tak lagi muat. Acara meluber ke teras beratap terop. Komunitas semakin membesar dan merapat.</p>
+            </div>
+            <div class="evo-step fade-in">
+                <div class="evo-dot"><span>FASE 3</span></div>
+                <h4>Restoran DK 26</h4>
+                <p>Berpindah ke suasana modern di Restoran DK 26. Layar monitor besar, tokoh-tokoh nasional hadir. Gerakan mulai diakui secara luas.</p>
+            </div>
+            <div class="evo-step fade-in">
+                <div class="evo-dot"><span>FASE 4</span></div>
+                <h4>Al-Hikmah 2026</h4>
+                <p>280 peserta dari 50 organisasi Islam. Sistem registrasi rapi, serupa seminar akbar. Hadir Plt. Sekjen Kemendikbud dan mantan Mendikbud.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== WARISAN / LEMBAGA ===== -->
+<section class="lembaga" id="warisan">
+    <div class="container">
+        <div class="section-label fade-in">Warisan & Jejaring</div>
+        <div class="gold-line fade-in"></div>
+        <h2 class="section-title fade-in">Lembaga-Lembaga yang Beliau Dirikan & Bina</h2>
+        <p class="section-subtitle fade-in">Setiap lembaga adalah bukti nyata bahwa visi besar dimulai dari langkah nyata. Beliau bukan hanya pemimpi, tetapi pembangun.</p>
+
+        <div class="lembaga-grid">
+            <div class="lembaga-card fade-in">
+                <div class="card-year">EST. ~1990-AN</div>
+                <h3>YLPI Al-Hikmah Surabaya</h3>
+                <p>Yayasan Lembaga Pendidikan Islam Al-Hikmah. Sekolah Islam terbaik di Jawa Timur dengan jenjang KBTK hingga SMA dan Boarding School. Magnum opus pendidikan beliau.</p>
+                <div class="role-badge">Ketua Pembina</div>
+            </div>
+            <div class="lembaga-card fade-in">
+                <div class="card-year">EST. 1987</div>
+                <h3>YDSF (Yayasan Dana Sosial Al-Falah)</h3>
+                <p>Didirikan bersama H. Abdul Karim. Lembaga filantropi Islam terbesar di Jawa Timur yang bergerak di bidang dakwah, pendidikan, sosial, dan kemanusiaan.</p>
+                <div class="role-badge">Pendiri</div>
+            </div>
+            <div class="lembaga-card fade-in">
+                <div class="card-year">EST. 1979</div>
+                <h3>Sekolah Al-Falah</h3>
+                <p>Dimulai dari TK Al-Falah, berkembang hingga SD, SMP, dan SMA. Cikal bakal gerakan pendidikan Islam berkualitas di Surabaya yang menginspirasi banyak lembaga lain.</p>
+                <div class="role-badge">Pendiri</div>
+            </div>
+            <div class="lembaga-card fade-in">
+                <div class="card-year">Pendidikan</div>
+                <h3>Kualita Pendidikan Indonesia (KPI)</h3>
+                <p>Lembaga yang fokus pada peningkatan mutu dan standarisasi kualitas pendidikan Islam di Indonesia. Memastikan pendidikan Islam tidak hanya bermoral tinggi, tetapi juga unggul secara akademik.</p>
+                <div class="role-badge">Pendiri</div>
+            </div>
+            <div class="lembaga-card fade-in">
+                <div class="card-year">Pendidikan Tinggi</div>
+                <h3>STKIP Al-Hikmah</h3>
+                <p>Sekolah Tinggi Keguruan dan Ilmu Pendidikan Al-Hikmah. Mencetak guru-guru berkualitas yang siap mengajar dengan standar tinggi dan landasan nilai Islam.</p>
+                <div class="role-badge">Pembina</div>
+            </div>
+            <div class="lembaga-card fade-in">
+                <div class="card-year">Pendidikan</div>
+                <h3>Yayasan Pendidikan Al-Irsyad Surabaya</h3>
+                <p>Melanjutkan semangat organisasi yang membesarkan beliau di masa muda. Al-Irsyad menjadi salah satu pilar gerakan pendidikan Islam di Surabaya.</p>
+                <div class="role-badge">Pembina</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== VISI & PEMIKIRAN ===== -->
+<section class="visi">
+    <div class="container">
+        <div class="section-label fade-in">Visi & Pemikiran</div>
+        <div class="gold-line fade-in"></div>
+        <h2 class="section-title fade-in" style="color:var(--white);">Lima Dimensi Etika Sang Komposer</h2>
+
+        <div class="visi-content">
+            <div class="visi-text fade-in-left">
+                <p>Dalam Halal Bi Halal Dakwah Surabaya tahun 2026 yang dihadiri 280 peserta dari 50 organisasi Islam, Ustadz Kadir menyampaikan pandangannya tentang lima dimensi etika yang harus menjadi fondasi pembangunan generasi berkarakter.</p>
+                <p>Beliau menekankan bahwa lembaga-lembaga dakwah tidak boleh berjalan sendiri-sendiri. Fragmentasi akan melemahkan, sementara kolaborasi akan menciptakan kekuatan yang dahsyat. Kelima dimensi ini menjadi kerangka holistik yang menghubungkan hubungan manusia dengan Tuhannya, sesamanya, dan lingkungannya.</p>
+                <p>Visi ini bukan retorika semata. Selama lebih dari 50 tahun, Ustadz Kadir telah membuktikannya melalui lembaga-lembaga nyata yang beliau bangun dan bina, dari ruang kelas hingga panggung nasional.</p>
+            </div>
+            <div class="etika-grid fade-in-right">
+                <div class="etika-item">
+                    <div class="etika-num">1</div>
+                    <span><strong>Ketuhanan (Ilahiyah)</strong> &mdash; Fondasi spiritual yang mendasari setiap langkah dan keputusan dalam kehidupan</span>
+                </div>
+                <div class="etika-item">
+                    <div class="etika-num">2</div>
+                    <span><strong>Keluarga & Guru</strong> &mdash; Pilar utama pembentukan karakter, tempat nilai-nilai pertama kali ditanamkan</span>
+                </div>
+                <div class="etika-item">
+                    <div class="etika-num">3</div>
+                    <span><strong>Tanggung Jawab Sosial</strong> &mdash; Kesadaran bahwa setiap individu memikul amanah terhadap masyarakatnya</span>
+                </div>
+                <div class="etika-item">
+                    <div class="etika-num">4</div>
+                    <span><strong>Ekologi</strong> &mdash; Menjaga kelestarian alam sebagai bagian dari ibadah dan warisan untuk generasi mendatang</span>
+                </div>
+                <div class="etika-item">
+                    <div class="etika-num">5</div>
+                    <span><strong>Akuntabilitas Pribadi</strong> &mdash; Setiap jiwa bertanggung jawab atas perbuatannya, di dunia dan akhirat</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PENGHARGAAN ===== -->
+<section class="awards">
+    <div class="container">
+        <div class="section-label fade-in">Penghargaan</div>
+        <div class="gold-line fade-in"></div>
+        <h2 class="section-title fade-in">Pengakuan atas Pengabdian</h2>
+        <p class="section-subtitle fade-in">Penghargaan tertinggi dari dunia akademik untuk seorang praktisi pendidikan yang telah membuktikan bahwa visi bisa menjadi kenyataan.</p>
+
+        <div class="awards-grid">
+            <div class="award-card fade-in">
+                <div class="award-year">2017</div>
+                <h3>Doktor Honoris Causa</h3>
+                <div class="award-from">Universitas Negeri Surabaya (UNESA)</div>
+                <p>Gelar Dr. HC pertama yang dianugerahkan UNESA dalam bidang Manajemen Pendidikan, diberikan pada 26 September 2017 dalam Rapat Senat Terbuka. Pengakuan tertinggi atas jasa dan pengabdian luar biasa dalam mengembangkan pendidikan Islam di Jawa Timur dan Indonesia selama puluhan tahun.</p>
+            </div>
+            <div class="award-card fade-in">
+                <div class="award-year">2024</div>
+                <h3>Inspiring Social Entrepreneur in Education</h3>
+                <div class="award-from">Sekolah Pascasarjana Universitas Airlangga (UNAIR)</div>
+                <p>Penghargaan Pasca Award yang diberikan atas kontribusi inspiratif beliau dalam membangun ekosistem kewirausahaan sosial di bidang pendidikan. Bukti bahwa pendekatan beliau yang menggabungkan semangat wirausaha dengan misi sosial telah menciptakan model yang layak direplikasi.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== GALERI ===== -->
+<section class="gallery" id="galeri">
+    <div class="container">
+        <div class="section-label fade-in">Dokumentasi</div>
+        <div class="gold-line fade-in"></div>
+        <h2 class="section-title fade-in">Galeri Perjalanan</h2>
+        <p class="section-subtitle fade-in">Momen-momen yang merekam jejak pengabdian dan perjuangan membangun peradaban melalui pendidikan.</p>
+
+        <div class="gallery-grid">
+            <div class="gallery-item wide fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/abdulkadir-baraja/halal-bihalal-dakwah-2026.jpg" alt="Halal Bihalal Dakwah Surabaya 2026">
+                <div class="overlay">Halal Bihalal Dakwah Surabaya 2026 - 280 peserta dari 50 organisasi</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/abdulkadir-baraja/doktor-hc-unesa.png" alt="Penerimaan Gelar Dr. HC dari UNESA 2017">
+                <div class="overlay">Penerimaan Gelar Dr. HC dari UNESA, 26 September 2017</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/abdulkadir-baraja/dialog-ydsf.jpg" alt="Dialog Tokoh Pendidikan bersama YDSF">
+                <div class="overlay">Dialog Tokoh Pendidikan bersama YDSF</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/kegiatan/hari-guru-nasional-01.jpg" alt="Peringatan Hari Guru Nasional">
+                <div class="overlay">Peringatan Hari Guru Nasional di Al-Hikmah</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/kegiatan/hari-guru-nasional-07.jpg" alt="Motivasi Hari Guru Nasional">
+                <div class="overlay">Motivasi bersama Ustadz Kadir di Hari Guru Nasional</div>
+            </div>
+            <div class="gallery-item wide fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/al-hikmah/full-day-school.jpg" alt="Al-Hikmah Full Day School">
+                <div class="overlay">Al-Hikmah Surabaya - Program Full Day School</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/al-hikmah/boarding-school.jpg" alt="Al-Hikmah Boarding School">
+                <div class="overlay">Fasilitas Boarding School Al-Hikmah</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/al-hikmah/golden-triangle.jpg" alt="Konsep Golden Triangle">
+                <div class="overlay">Konsep Golden Triangle - Sekolah, Orang Tua, Masyarakat</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/kegiatan/hari-guru-nasional-02.jpg" alt="Kegiatan Hari Guru">
+                <div class="overlay">Dokumentasi Kegiatan Hari Guru Nasional</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/kegiatan/hari-guru-nasional-03.jpg" alt="Kegiatan Hari Guru">
+                <div class="overlay">Suasana Peringatan Hari Guru di Al-Hikmah</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/al-hikmah/prestasi-01.jpg" alt="Prestasi Siswa Al-Hikmah">
+                <div class="overlay">Galeri Prestasi Siswa Al-Hikmah</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/al-hikmah/prestasi-02.jpg" alt="Prestasi Siswa Al-Hikmah">
+                <div class="overlay">Prestasi Siswa Al-Hikmah Surabaya</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/al-hikmah/e-learning.jpg" alt="E-Learning Al-Hikmah">
+                <div class="overlay">Sistem E-Learning Al-Hikmah</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/kegiatan/hari-guru-nasional-04.jpg" alt="Kegiatan Hari Guru">
+                <div class="overlay">Kebersamaan di Hari Guru Nasional</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/al-hikmah/berita-01.jpg" alt="Berita Al-Hikmah">
+                <div class="overlay">Dokumentasi Kegiatan Al-Hikmah Surabaya</div>
+            </div>
+            <div class="gallery-item fade-in" onclick="openLightbox(this)">
+                <img src="aset-foto/al-hikmah/berita-02.jpg" alt="Berita Al-Hikmah">
+                <div class="overlay">Kegiatan Terkini Al-Hikmah Surabaya</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CLOSING ===== -->
+<section class="closing">
+    <div class="closing-ornament fade-in">
+        <span>&#9733;</span>
+    </div>
+    <h2 class="fade-in">Benih yang Beliau Tanam di Ruang Tamu Dulu, Kini Telah Menjadi Hutan Peradaban yang Rimbun</h2>
+    <p class="fade-in">Lebih dari setengah abad Ustadz Kadir mencurahkan hidupnya untuk satu misi: membangun peradaban melalui pendidikan Islam yang berkualitas. Dari seorang mahasiswa aktivis masjid kampus di ITS, hingga menjadi komposer gerakan yang merajut potensi masjid, lembaga pendidikan, dan pengusaha menjadi satu harmoni kekuatan.</p>
+    <p class="fade-in">Di usia 80 tahun, api perjuangan beliau tidak pernah padam. Setiap pertemuan adalah benih gerakan. Setiap Halalbihalal adalah momentum untuk melangkah lebih jauh. Dan setiap guru yang berkualitas adalah jantung dari peradaban yang beliau impikan.</p>
+    <p class="fade-in" style="color: var(--gold); font-style: italic; font-size: 1.25rem; margin-top: 30px;">Satu mercusuar lebih baik dari kegelapan.<br>Dari satu, menjadi lima. Dari lima, menjadi lima puluh.<br>Inilah compounding effect untuk umat.</p>
+
+    <div class="dua font-arabic fade-in">&#1580;&#1614;&#1586;&#1614;&#1575;&#1603;&#1614; &#1575;&#1604;&#1604;&#1617;&#1607;&#1615; &#1582;&#1614;&#1610;&#1618;&#1585;&#1611;&#1575;</div>
+    <div class="dua-translation fade-in">Jazaakallahu khairan &mdash; Semoga Allah membalas kebaikan beliau</div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>Tribute untuk Dr. (HC) Ir. Abdulkadir Baraja &mdash; Sang Komposer Peradaban</p>
+    <p style="margin-top:5px;">Narasi oleh Ma'mun Afani &bull; Halaman tribute dibuat dengan penuh hormat</p>
+</footer>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="close-btn">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+</div>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 80) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    // Scroll animations (Intersection Observer)
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right').forEach(el => {
+        observer.observe(el);
+    });
+
+    // Lightbox
+    function openLightbox(el) {
+        const img = el.querySelector('img');
+        document.getElementById('lightbox-img').src = img.src;
+        document.getElementById('lightbox').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+        document.getElementById('lightbox').classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeLightbox();
+    });
+
+    // Smooth scroll for nav links
+    document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                document.querySelector('.nav-links').classList.remove('open');
+            }
+        });
+    });
+
+    // Close mobile nav on click outside
+    document.addEventListener('click', (e) => {
+        const navLinks = document.querySelector('.nav-links');
+        const navToggle = document.querySelector('.nav-toggle');
+        if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
+            navLinks.classList.remove('open');
+        }
+    });
+</script>
+
+</body>
+</html>
